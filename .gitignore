@@ -1,0 +1,23 @@
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+
+# Visual Studio
+.vs/
+
+# Node
+**/node_modules/
+**/dist/
+
+# Environment / secrets
+**/appsettings.Development.json
+.env
+.env.*
+
+# User-specific files
+*.user
+*.suo
+
+# Logs
+*.log
